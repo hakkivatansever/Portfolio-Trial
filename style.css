@@ -266,3 +266,12 @@ about-content .btn {
  ::-webkit-scrollbar-track{
     background: var(--second-bg-color);
  }
+
+/* -------------------------------------------------------------------------- */
+
+.heading{
+    text-align: center;
+    font-size: 7rem;
+    margin:5rem 0;
+}
+
