@@ -264,6 +264,10 @@ about-content .btn {
   
  }
 
+ ::-webkit-scrollbar-thumb:active{
+    background: #c2410c;
+ }
+
  ::-webkit-scrollbar-track{
     background: var(--second-bg-color);
  }
