@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website </title>
+    <meta name="description" content="Hakki Vatansever - .NET Developer portfolio. C# ve ASP.NET Core projeleri, hizmetler ve iletişim.">
+    <meta name="theme-color" content="#080808">
+    <title>Hakki Vatansever | .NET Developer</title>
     <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 </head>
 <body>
@@ -19,14 +24,14 @@
             Hakki <span>Vatansever</span>
         </a>
 
-        <i class="bx bx-menu" id="menu-icon"></i>
+        <button class="bx bx-menu" id="menu-icon" type="button" aria-label="Menüyü aç" aria-expanded="false"></button>
 
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Ana navigasyon">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
             <a href="#projects">Projects</a>
-           
+            <a href="#contact">Contact</a>
         </nav>
 
         <a href="#contact" class="gradient-btn">Contact Me</a>
@@ -40,38 +45,31 @@
 
     <section class="home" id="home">
         <div class="home-content">
-            <h1>Hi, It's <span>Hakki</span></h1>
-            <h3>I'm a <span>.NET Developer</span></h3>
-             <p>lorem ipsum dolor sit amet, consectetur 
-            adipiscing elit. Sed do eiusmod tempor incididunt
-             ut labore et dolore magna aliqua.
-            </p>
+            <h1>Merhaba, Ben <span>Hakki</span></h1>
+            <h3><span>.NET Developer</span></h3>
+             <p>C#, ASP.NET Core ve modern web teknolojileriyle güvenilir, ölçeklenebilir ve kullanıcı odaklı uygulamalar geliştiriyorum.</p>
             <div class="social-icons">
-                <a href="#"><i class="bx bxl-linkedin"></i></a>
-                <a href="#"><i class="bx bxl-github"></i></a>
-                <a href="#"><i class="bx bxl-instagram"></i></a>
-                <a href="#"><i class="bx bxl-twitter"></i></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bx bxl-twitter"></i></a>
             </div>
             <div class="btn-group">
-                <a href="#" class="btn">Hire</a>
+                <a href="#contact" class="btn">Benimle Çalışın</a>
+                <a href="#projects" class="btn">Projelerimi Gör</a>
             </div>
         </div>
     
-        <div class="home-img"><img src="image.jpg" alt=""></div>
+        <div class="home-img"><img src="image.jpg" alt="Hakki Vatansever"></div>
     </section>
 
     <section class="about" id="about">
         <div class="about-img">
-            <img src="image.jpg" alt="">
+            <img src="image.jpg" alt="Hakki Vatansever hakkında">
         </div>
         <div class="about-content">
             <h2>About <span>Me</span></h2>
-            <p>Lorem ipsum dolor sit amet,
-                 consectetur adipiscing elit.
-                  Sed do eiusmod tempor inc
-                  ididunt ut labore et dol
-                  ore magna aliqua.
-            </p>
+            <p>Backend geliştirme ve kullanıcı odaklı arayüzler alanında kendimi sürekli geliştiriyorum. Temiz kod, sürdürülebilir mimari ve işlevsel çözümler üretmeye odaklanıyorum.</p>
         </div>
 
     </section>
@@ -88,10 +86,7 @@
                 <div class="service-info">
                     <i class='bx bxl-figma'></i>
                     <h4>UI / UX Design</h4>
-                    <p>Lorem ipsum dolor sit amet, 
-                        consectetur adipiscing elit. 
-                        Sed do eiusmod tempor incididunt ut 
-                        labore et dolore magna aliqua.</p>
+                    <p>Kullanıcı ihtiyaçlarına odaklanan, sade ve erişilebilir arayüz tasarımları hazırlıyorum.</p>
                 </div>
             </div>
 
@@ -99,10 +94,7 @@
                 <div class="service-info">
                     <i class='bx bx-code-curly'></i>
                     <h4>Web Development</h4>
-                    <p>Lorem ipsum dolor sit amet, 
-                        consectetur adipiscing elit. 
-                        Sed do eiusmod tempor incididunt ut 
-                        labore et dolore magna aliqua.</p>
+                    <p>ASP.NET Core ve modern web teknolojileriyle performanslı, güvenli ve duyarlı uygulamalar geliştiriyorum.</p>
                 </div>
             </div>
 
@@ -110,10 +102,7 @@
                 <div class="service-info">
                     <i class='bx bx-code'></i>
                     <h4>App Development</h4>
-                    <p>Lorem ipsum dolor sit amet, 
-                        consectetur adipiscing elit. 
-                        Sed do eiusmod tempor incididunt ut 
-                        labore et dolore magna aliqua.</p>
+                    <p>Veri odaklı projeler için ölçeklenebilir API, servis ve masaüstü uygulama çözümleri geliştiriyorum.</p>
                 </div>
             </div>
 
@@ -135,93 +124,51 @@
 
         <div class="projects-box">
             <div class="project-card">
-                <img src="image-2.jpg" alt="">    
+                <img src="image-2.jpg" alt="Proje 1 ön izlemesi">
 
                 <h3>Project 1</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
             <div class="project-card">
-                <img src="image-3.jpg" alt="">    
+                <img src="image-3.jpg" alt="Proje 2 ön izlemesi">
 
                 <h3>Project 2</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
             <div class="project-card">
-                <img src="image-4.jpg" alt="">    
+                <img src="image-4.jpg" alt="Proje 3 ön izlemesi">
 
                 <h3>Project 3</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
             <div class="project-card">
-                <img src="image-5.jpg" alt="">    
+                <img src="image-5.jpg" alt="Proje 4 ön izlemesi">
 
                 <h3>Project 4</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
             <div class="project-card">
-                <img src="image-5.jpg" alt="">    
+                <img src="image-5.jpg" alt="Proje 5 ön izlemesi">
 
                 <h3>Project 5</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
             <div class="project-card">
-                <img src="image-2.jpg" alt="">    
+                <img src="image-2.jpg" alt="Proje 6 ön izlemesi">
 
                 <h3>Project 6</h3>
-                <p>Lorem ipsum dolor sit amet 
-                    consectetur adipisicing elit.
-                    Maxime similique ut repellat, 
-                    cupiditate nostrum quae inventore 
-                    necessitatibus aperiam assumenda illo odit
-                     magnam. Itaque ipsam laborum sint nesciunt 
-                     beatae commodi in?
-                </p>
-                <div class="btn">Review Project</div>
+                <p>Bu projenin amacı, kullanılan teknolojiler ve sonuçları açıklayan kısa bir proje özeti.</p>
+                <a href="#contact" class="btn">Proje Detayı</a>
             </div>
 
         </div>
@@ -260,7 +207,10 @@
 
     <!-- FOOTER START -->
 
-    <footer class="footer"></footer>
+    <footer class="footer">
+        <p>&copy; <span id="current-year">2026</span> Hakki Vatansever. Tüm hakları saklıdır.</p>
+        <a href="#home" aria-label="Sayfanın başına dön">Başa dön ↑</a>
+    </footer>
 
     <!-- FOOTER END -->
 

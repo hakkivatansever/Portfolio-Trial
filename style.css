@@ -44,6 +44,13 @@ body{
     font-size: 3.5rem;
     color: var(--main-color);
     display: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.header.scrolled {
+    background: rgba(8, 8, 8, 0.92);
 }
 
 .logo{
@@ -235,7 +242,7 @@ section{
     box-shadow: 0 0 25px var(--main-color);
     transition: 0.4s ease-in-out;
 }
-about-img img:hover{
+.about-img img:hover{
     box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color), 0 0 100px var(--main-color);
 }
 
@@ -250,7 +257,7 @@ about-img img:hover{
     margin-bottom: 2rem;
 }
 
-about-content .btn {
+.about-content .btn {
     margin:3rem 0;
 }
  /* -------------------------------------------------------------------------- */
@@ -443,4 +450,149 @@ about-content .btn {
 
 .contact form .input-group-2 .btn{
     margin-top: 2.5rem;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem 15%;
+    background: var(--second-bg-color);
+    border-top: 1px solid rgba(234, 88, 12, 0.35);
+    font-size: 1.5rem;
+}
+
+.footer a{
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible{
+    outline: 3px solid #ffd08a;
+    outline-offset: 4px;
+}
+
+@media (max-width: 995px){
+    section{
+        padding: 10rem 5%;
+    }
+
+    .header{
+        padding: 2.5rem 5%;
+    }
+
+    #menu-icon{
+        display: block;
+    }
+
+    .navbar{
+        position: absolute;
+        top: 100%;
+        right: 5%;
+        width: min(30rem, 90vw);
+        padding: 2rem;
+        display: none;
+        flex-direction: column;
+        background: rgba(8, 8, 8, 0.98);
+        border: 2px solid var(--main-color);
+        border-radius: 2rem;
+    }
+
+    .navbar.active{
+        display: flex;
+    }
+
+    .navbar a{
+        display: block;
+        margin: 0;
+        padding: 1.2rem;
+    }
+
+    .gradient-btn{
+        display: none;
+    }
+
+    .home,
+    .about{
+        flex-direction: column;
+        gap: 5rem;
+        text-align: center;
+    }
+
+    .home-content,
+    .about-content h2{
+        align-items: center;
+        text-align: center;
+    }
+
+    .home-img img,
+    .about-img img{
+        width: min(60vw, 32rem);
+    }
+
+    .contact form{
+        flex-direction: column;
+    }
+
+    .contact form .input-group,
+    .contact form .input-group-2{
+        width: 100%;
+    }
+
+    .footer{
+        padding: 3rem 5%;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px){
+    html{
+        font-size: 55%;
+    }
+
+    section{
+        min-height: auto;
+        padding: 8rem 5%;
+    }
+
+    .home{
+        padding-top: 14rem;
+    }
+
+    .heading,
+    .about-content h2{
+        font-size: 5rem;
+    }
+
+    .home-content h1{
+        font-size: 5.5rem;
+    }
+
+    .home-content h3{
+        font-size: 3.2rem;
+    }
+
+    .projects-box,
+    .services-container{
+        grid-template-columns: 1fr;
+    }
+
+    .service-box{
+        height: auto;
+        min-height: 42rem;
+    }
+
+    .project-card img{
+        height: 18rem;
+    }
+
+    .contact form .input-box input,
+    .contact form textarea{
+        padding: 2rem;
+    }
 }
