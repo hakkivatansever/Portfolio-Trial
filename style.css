@@ -411,3 +411,14 @@ about-content .btn {
     text-align: center;
 }
 
+.contact form .input-box input, .contact form textarea{
+    width: 100%;
+    padding: 2.5rem;
+    font-size: 1.8rem;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border-radius: 2rem;;
+    border: 2px solid var(--main-color)
+    margin: 1.5rem 0;
+    
+}
